@@ -1,0 +1,66 @@
+# ============================
+# ENTORNOS VIRTUALES DE PYTHON
+# ============================
+venv/
+env/
+ENV/
+.venv/
+
+# ============================
+# CACHES DE PYTHON
+# ============================ 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ============================
+# SQLITE (NO SE VERSIONA)
+# ============================ 
+db.sqlite3
+db.sqlite3-journal
+
+# ============================
+# ARCHIVOS SENSIBLES
+# ============================ 
+.env
+*.env
+
+# ============================
+# LOGS
+# ============================ 
+*.log
+
+# ============================
+# DJANGO STATIC / MEDIA
+# ============================
+staticfiles/
+static/
+media/
+mediafiles/
+
+# ============================
+# BUILD Y NODE MODULES DE REACT
+# ============================ 
+node_modules/
+build/
+dist/
+
+# ============================
+# ARCHIVOS DE NPM / YARN
+# ============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================
+# EDITOR / IDE
+# ============================
+.vscode/
+.idea/
+
+# ============================
+# SISTEMA OPERATIVO
+# ============================
+.DS_Store
+Thumbs.db
